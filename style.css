@@ -1,0 +1,67 @@
+:root {
+    --primary: #2c3e50;
+    --accent: #3498db;
+    --bg: #f4f7f6;
+    --text: #333;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    margin: 0;
+    transition: 0.3s;
+}
+
+header {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.container {
+    display: flex;
+    max-width: 1000px;
+    margin: 2rem auto;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+aside {
+    flex: 1;
+    background: #ecf0f1;
+    padding: 2rem;
+}
+
+main {
+    flex: 2;
+    padding: 2rem;
+}
+
+h3 {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 5px;
+    color: var(--primary);
+}
+
+#modeToggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: none;
+    background: var(--primary);
+    color: white;
+}
+
+/* Dark Mode Classes */
+body.dark-mode {
+    --bg: #1a1a1a;
+    --text: #eee;
+}
+body.dark-mode .container { background: #2c2c2c; color: white; }
+body.dark-mode aside { background: #333; }
